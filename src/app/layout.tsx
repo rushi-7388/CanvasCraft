@@ -3,6 +3,7 @@ import "~/styles/globals.css";
 import { Inter } from "next/font/google";
 import { type Metadata } from "next";
 
+
 export const metadata: Metadata = {
   title: "Drawing",
   description: "Drawing",
@@ -19,7 +20,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.className}`}>
-      <body className="overflow-hidden overscroll-none">{children}</body>
+      <body className="overflow-hidden overscroll-none">
+        {children}
+      </body>
     </html>
   );
 }
